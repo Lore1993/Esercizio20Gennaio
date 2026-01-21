@@ -7,6 +7,8 @@
 
     <persistence-unit name="esercizio20gennaiopu">
 
+        <class>lorenzo.pellegrini.entities.Evento</class>
+
         <properties>
             <property name="jakarta.persistence.jdbc.url"
                       value="jdbc:postgresql://localhost:5432/esercizio20gennaiodb"/>
